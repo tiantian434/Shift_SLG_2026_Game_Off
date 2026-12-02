@@ -4,7 +4,6 @@ signal closed
 
 const Art := preload("res://views/ui/ui_art.gd")
 const Motion := preload("res://views/ui/panel_motion.gd")
-const NICKNAME_FONT := preload("res://views/menus/credits_nickname_font.tres")
 const CONTRIBUTORS := [
 	["主策划", "BirdCO3"],
 	["玩法设计", "Ykele（羽毛笔厨）"],
@@ -36,7 +35,6 @@ func _ready() -> void:
 		var nickname := Label.new()
 		nickname.auto_translate_mode = Node.AUTO_TRANSLATE_MODE_DISABLED
 		nickname.text = entry[1]
-		nickname.add_theme_font_override(&"font", NICKNAME_FONT)
 		nickname.add_theme_color_override(&"font_color", Art.INK)
 		nickname.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		_roster.add_child(nickname)

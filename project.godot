@@ -35,6 +35,10 @@ window/size/window_height_override=720
 window/stretch/mode="canvas_items"
 window/stretch/aspect="keep"
 
+[gui]
+
+theme/custom_font="res://views/ui/ui_font.tres"
+
 [input]
 
 ui_focus_next={

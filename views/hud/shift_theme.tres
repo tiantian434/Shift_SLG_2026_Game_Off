@@ -28,7 +28,7 @@
 [ext_resource type="FontFile" uid="uid://pti42qnvgbi" path="res://assets/art/ui/aa-dotted-date.ttf" id="DateFont"]
 [ext_resource type="FontFile" uid="uid://ddrrd183oaxww" path="res://assets/art/ui/aa-dream-display.ttf" id="DisplayFont"]
 [ext_resource type="FontFile" uid="uid://wc6dgbnoldrq" path="res://assets/art/ui/hy-pixel-hud.ttf" id="HUDFont"]
-[ext_resource type="FontFile" uid="uid://dhy66fd6n577k" path="res://assets/art/ui/hy-pixel-ui.ttf" id="UIFont"]
+[ext_resource type="FontVariation" path="res://views/ui/ui_font.tres" id="UIFont"]
 
 [sub_resource type="StyleBoxFlat" id="ButtonDisabled"]
 bg_color = Color(0.176, 0.14, 0.117, 1)
