@@ -8,6 +8,7 @@ const ConfirmationPanel := preload("res://views/ui/confirmation_panel.gd")
 const CONFIRMATION_PATH := "res://views/ui/confirmation_panel.tscn"
 const GameSettings := preload("res://app/game_settings.gd")
 const SettingsMenu := preload("res://views/menus/settings_menu.gd")
+const UI_FONT := preload("res://views/ui/ui_font.tres")
 const PAUSE_BUTTON_ART := [
 	["%ResumeGame", "wide", "resume", Vector2(65, 16), "继续游戏"],
 	["%Settings", "wide", "settings", Vector2(33, 16), "设置"],
@@ -30,6 +31,8 @@ var _settings := GameSettings.new()
 
 func _ready() -> void:
 	process_mode = Node.PROCESS_MODE_ALWAYS
+	# Unthemed controls and native tooltips also need the bundled font on Web.
+	ThemeDB.get_default_theme().default_font = UI_FONT
 	_settings.restore(get_tree().root)
 
 
